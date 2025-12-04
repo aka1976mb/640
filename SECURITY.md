@@ -14,8 +14,11 @@ currently being supported with security updates.
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+We take security vulnerabilities in our project seriously. If you discover a security issue, please report it to us privately through GitHub's security reporting feature. You can do this by clicking the "Report a vulnerability" button on the "Security" tab of our repository.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+You can expect the following from us:
+- A timely acknowledgement of your report (usually within 2 business days).
+- Regular updates on the status of the vulnerability.
+- Notification when the vulnerability has been patched.
+
+We appreciate your help in keeping our project secure.
